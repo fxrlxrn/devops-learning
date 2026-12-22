@@ -1,0 +1,10 @@
+# DevOps Learning
+
+My journey to become a DevOps Engineer.
+
+## Roadmap
+
+- Git
+- Linux
+- Docker
+- Docker Compose
