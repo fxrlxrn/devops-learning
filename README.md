@@ -8,3 +8,4 @@ My journey to become a DevOps Engineer.
 - Linux
 - Docker
 - Docker Compose
+- 2000 elo cs2
