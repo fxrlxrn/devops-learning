@@ -9,3 +9,4 @@ My journey to become a DevOps Engineer.
 - Docker
 - Docker Compose
 - 2000 elo cs2
+- 932 elo bot
